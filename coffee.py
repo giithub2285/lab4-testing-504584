@@ -159,3 +159,4 @@ def format_receipt(items, total, discount=0):
     lines.append(f"Итого: {total} руб.")
     lines.append("Спасибо за покупку!")
     return "\n".join(lines)
+
